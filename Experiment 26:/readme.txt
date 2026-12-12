@@ -1,0 +1,1 @@
+Aim:Implement a structure for student details. Store multiply student in an array and display their imformation.

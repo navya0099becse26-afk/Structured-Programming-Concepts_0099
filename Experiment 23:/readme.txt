@@ -1,0 +1,1 @@
+Aim: Practice while an array of interger is given, find all duplicates in the array.

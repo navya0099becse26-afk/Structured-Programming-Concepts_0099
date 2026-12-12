@@ -1,0 +1,1 @@
+Aim: Use array concepts to find trasnpose of a Matrix.
