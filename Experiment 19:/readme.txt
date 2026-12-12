@@ -1,0 +1,1 @@
+Aim: Write Program to display Prime Numbers between Interval using Functions. 

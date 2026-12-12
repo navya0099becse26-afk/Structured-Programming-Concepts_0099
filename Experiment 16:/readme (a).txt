@@ -1,0 +1,1 @@
+Aim: a) To write a c program to print left-aligned pattern 

@@ -1,0 +1,1 @@
+Aim: To write a C program using a while loop to calculate and print the sum of the first N natural numbers. 

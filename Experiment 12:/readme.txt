@@ -1,0 +1,1 @@
+Aim: To write a C program using a for loop to check whether a given number is an Armstrong number or not. 

@@ -1,0 +1,1 @@
+Aim: To write  the program to print the multiplication grid pattern. 

@@ -1,0 +1,1 @@
+Aim: To write a C program to generate the Fibonacci series up to n terms using a loop. 

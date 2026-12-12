@@ -1,0 +1,1 @@
+Aim: b) To write a C program to check whether an entered number is positive, negative or zero using a switch-case statement. 

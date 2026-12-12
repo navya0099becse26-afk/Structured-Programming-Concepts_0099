@@ -1,0 +1,1 @@
+Aim (b): Print sum of Even numbers till N 

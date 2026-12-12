@@ -1,0 +1,1 @@
+b) To write a c program to print  right-aligned pattern 

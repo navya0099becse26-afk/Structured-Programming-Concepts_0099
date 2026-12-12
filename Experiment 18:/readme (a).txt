@@ -1,0 +1,1 @@
+Aim: a) To print first 10 Fibonacci number 
