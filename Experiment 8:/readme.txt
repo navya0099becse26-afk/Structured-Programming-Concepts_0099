@@ -1,0 +1,1 @@
+Aim: To write a C program using the ternary operator to find the maximum of three numbers and perform type casting between int, float, and char data types. 

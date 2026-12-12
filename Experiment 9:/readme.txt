@@ -1,0 +1,1 @@
+Aim: To write a C program to evaluate different mathematical equations using arithmetic operators and mathematical functions. 

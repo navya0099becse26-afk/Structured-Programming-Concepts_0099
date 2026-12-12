@@ -1,0 +1,1 @@
+Aim:  To write a simple C program to print "Hello, C!" on the screen, understand the main() function and basic C syntax, and compile and execute the program. 

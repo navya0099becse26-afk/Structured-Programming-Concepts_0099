@@ -1,0 +1,1 @@
+Aim: To declare variables of different data types (int, char, float) and constants, assign values, and display them. Understand naming conventions and the scope of variables in C. 

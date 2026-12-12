@@ -1,0 +1,1 @@
+Aim: To write a C program using macros and preprocessor directives. Use #define to create constants, include stdio.h,  and demonstrate the use of comments in a program. 

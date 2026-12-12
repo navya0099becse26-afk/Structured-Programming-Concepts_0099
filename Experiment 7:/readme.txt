@@ -1,0 +1,1 @@
+Aim: Implements a program to perform arithmetic, relations, logical, assignment, increment/decrement, and bitwise operations. Display results clearly. 

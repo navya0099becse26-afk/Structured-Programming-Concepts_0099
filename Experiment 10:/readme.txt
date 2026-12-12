@@ -1,0 +1,1 @@
+Aim: To write a C program to calculate grades based on marks using if-else and else-if ladder and display grade remarks using a switch-case statement. 

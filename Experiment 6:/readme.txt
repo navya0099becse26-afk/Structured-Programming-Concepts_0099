@@ -1,0 +1,1 @@
+Aim: To write a C program to demonstrate different data types and type modifiers, print their sizes using the sizeof() operator, and perform sample arithmetic operations. 

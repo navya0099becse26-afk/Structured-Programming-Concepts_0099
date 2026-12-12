@@ -1,0 +1,1 @@
+Aim: To write a C program to take user input of name, age and marks in three subjects and display the details in a formatted way. 
